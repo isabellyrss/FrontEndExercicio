@@ -1,0 +1,13 @@
+body{
+    background-color: rgb(241, 221, 228);
+}
+
+a{
+    font-size: larger;
+    color: azure;
+    padding: 20px;
+}
+
+.Menu{
+    padding: 20px;
+}
